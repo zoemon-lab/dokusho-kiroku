@@ -1,0 +1,27 @@
+{
+  "name": "ドクショキロク｜読書の記録と1年のグラフ",
+  "short_name": "ドクショキロク",
+  "description": "本を登録：題名・作者・ジャンル（物語・ミステリー・SF・歴史・伝記・科学・スポーツ・まんが・詩・ノンフィクション・その他）・ページ数・読み始めた日。読みかけの本は「今日はここまで（ページ）」を記録するとしおりが進み、読み終わった日と★1〜5",
+  "id": "/dokusho-kiroku/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#7c2d12",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
